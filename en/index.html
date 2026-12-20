@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <base href="../">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="src/img/logo.png" type="image/x-icon">
+        <link rel="stylesheet" href="src/css/style.css">
+        <title>africha</title>
+    
+    </head>
+    <body>
+    
+
+        <!-- header -->
+        <header class="w-c-c">
+            <article class="w-sb-c">
+                <div class="logo">
+                    <img src="src/img/logo.png" alt="">
+                    <h1>Africha</h1>
+                </div>
+                <div>
+                    <div class="lang w-c-c">
+                        <div class="langBack" id="lang-back" onclick="asides('lang','display: none','display: flex','display: none','display: block')"></div>
+                        <div class="option w-c-c" id="lang">
+                            <a href="ar/"><button>AR</button></a>
+                            <a href="en/"><button>EN</button></a>
+                        </div>
+                        <h2>EN</h2>
+                        <svg onclick="asides('lang','display: none','display: flex','display: none','display: block')" xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M18.71,8.21a1,1,0,0,0-1.42,0l-4.58,4.58a1,1,0,0,1-1.42,0L6.71,8.21a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.59,4.59a3,3,0,0,0,4.24,0l4.59-4.59A1,1,0,0,0,18.71,8.21Z"/></svg>
+                    </div>
+                    <ul dir="ltr" class="w-c-c">
+                        <li class="w-c-c"><button onclick="goSection('hero')" id="hero-btn1" class="active">Home</button></li>
+                        <li class="w-c-c"><button onclick="goSection('info')" id="info-btn1">About Us</button></li>
+                        <li class="w-c-c"><button onclick="goSection('gallery')" id="gallery-btn1">Gallery</button></li>
+                        <li class="w-c-c"><button onclick="goSection('location')" id="location-btn1">Our Location</button></li>
+                        <li class="w-c-c"><button onclick="goSection('prodInfo')" id="prodInfo-btn1">Our Products</button></li>
+                        <li class="w-c-c"><button onclick="goSection('advantages')" id="advantages-btn1">Why Choose Us</button></li>
+                    </ul>
+                    <div class="explore w-c-c">
+                        <button onclick="goSection('info')">Explore</button>
+                    </div>
+                    <div class="menuBtn w-c-c">
+                        <svg onclick="asides('menu','right: -330px','right: 0px','display: none','display: block')" xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><rect y="11" width="24" height="2" rx="1"/><rect y="4" width="24" height="2" rx="1"/><rect y="18" width="24" height="2" rx="1"/></svg>
+                    </div>
+                </div>
+            </article>
+        </header>
+
+
+        <!-- menu bar -->
+        <aside class="menuBack" id="menu-back" onclick="asides('menu','right: -330px','right: 0px','display: none','display: block')"></aside>
+        <aside class="menu w-c-c" id="menu">
+            <article class="w-c-fs">
+                <div class="head w-sb-c">
+                    <div class="w-c-c">
+                        <svg onclick="asides('menu','right: -330px','right: 0px','display: none','display: block')" xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M10.6,12.71a1,1,0,0,1,0-1.42l4.59-4.58a1,1,0,0,0,0-1.42,1,1,0,0,0-1.41,0L9.19,9.88a3,3,0,0,0,0,4.24l4.59,4.59a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.42Z"/></svg>
+                    </div>
+                    <h2><span></span>Menu</h2>
+                </div>
+                <div class="body">
+                    <ul class="w-c-c">
+                        <li class="w-c-c"><button onclick="goSection('hero')" id="hero-btn2">Home</button></li>
+                        <li class="w-c-c"><button onclick="goSection('info')" id="info-btn2">About Us</button></li>
+                        <li class="w-c-c"><button onclick="goSection('gallery')" id="gallery-btn2">Gallery</button></li>
+                        <li class="w-c-c"><button onclick="goSection('location')" id="location-btn2">Our Location</button></li>
+                        <li class="w-c-c"><button onclick="goSection('prodInfo')" id="prodInfo-btn2">Our Products</button></li>
+                        <li class="w-c-c"><button onclick="goSection('advantages')" id="advantages-btn2">Why Choose Us</button></li>
+                    </ul>
+                </div>
+            </article>
+        </aside>
+     
+
+        <!-- hero section -->
+        <section class="hero w-c-c" dir="ltr" id="hero">
+            <article>
+                <div class="hello w-c-c">
+                    <h4>Looking for distinctive furniture for your home?</h4>
+                    <h2>Let us offer you furniture that suits your taste</h2>
+                    <p>If you have finished renovating your home and it is time to choose distinctive furniture for it, you have come to the right place to get the finest furniture, from rugs and sofas to much more...</p>
+                    <div>
+                        <a href="https://wa.me/212717984647"><button>WhatsApp</button></a>
+                    </div>
+                </div>
+                <div class="pic w-c-c">
+                    <div>
+                        <div class="imgbox w-c-c">
+                            <img src="src/img/heropng1.jpg" alt="">
+                        </div>
+                        <div class="imgbox w-c-c">
+                            <img src="src/img/heropng2.jpg" alt="">
+                        </div>
+                        <div class="imgbox w-c-c">
+                            <img src="src/img/heropng3.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+      
+      
+        <!-- info -->
+        <section class="info w-c-c" id="info">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>Introduction</h2>
+                </div>
+                <div class="contant w-c-c" dir="ltr">
+                    <div class="box">
+                        <div class="textInfo w-se-c">
+                             <div class="title">
+                                <div class="infoimg w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8"/><path d="M10 20v-5h4v5"/></svg>
+                                </div>
+                                <h2>About the Store</h2>
+                            </div>
+                            <div class="text">
+                                <p>Africha is a home furniture store founded in September 2012. It offers different types of home furniture, both locally made and modern, and imports most of its products from abroad, as far as India. It provides a wide variety of furniture, from bedding to chandeliers.</p>
+                            </div>
+                        </div>
+                        <div class="imgOfInfo">
+                            <img src="src/img/store.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="textInfo w-se-c">
+                            <div class="title">
+                                <div class="infoimg w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17a7 7 0 0 1 14 0"/><path d="M3 17h18"/><path d="M12 7V5"/><path d="M10 5h4"/><path d="M4 20h16"/></svg>
+                                </div>
+                                <h2>About the Store's Services</h2>
+                            </div>
+                            <div class="text">
+                                <p>Our store offers a variety of services to provide furniture tailored to you, such as sourcing a specific piece of furniture you like, with different options in shape, style and type, and a custom furniture-making service, where we build furniture from scratch exactly the way you want it.</p>
+                            </div>
+                        </div>
+                        <div class="imgOfInfo">
+                            <img src="src/img/services.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+           
+           
+        <!-- gallery -->
+        <section class="gallery w-c-c" id="gallery">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>Gallery</h2>
+                </div>
+                <div class="contant w-c-c" dir="ltr">
+                    <div class="box w-c-c">
+                        <div class="title">
+                                <div class="infoimg w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-5-9 9"/></svg>
+                                </div>
+                            <h2>Photos of Our Humble Store</h2>
+                        </div>
+                        <div class="images" dir="rtl">
+                            <div class="group" aria-hidden="false">
+                                <img src="src/img/storepng1.png" alt="">
+                                <img src="src/img/storepng2.png" alt="">
+                                <img src="src/img/storepng3.png" alt="">
+                                <img src="src/img/storepng4.png" alt="">
+                                <img src="src/img/storepng5.png" alt="">
+                            </div>
+                            <div class="group">
+                                <img src="src/img/storepng1.png" alt="">
+                                <img src="src/img/storepng2.png" alt="">
+                                <img src="src/img/storepng3.png" alt="">
+                                <img src="src/img/storepng4.png" alt="">
+                                <img src="src/img/storepng5.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box w-c-c">
+                    <div class="title">
+                        <div class="infoimg w-c-c">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 8v5"/><path d="M9.5 13h5"/><path d="M9.5 13v3"/><path d="M14.5 13v3"/></svg>
+                        </div>
+                        <h2>Photos of Examples of Our Furniture</h2>
+                    </div>
+                    <div class="images" dir="rtl">
+                        <div class="group">
+                            <img src="src/img/prodpng1.png" alt="">
+                            <img src="src/img/prodpng2.png" alt="">
+                            <img src="src/img/prodpng3.png" alt="">
+                            <img src="src/img/prodpng4.png" alt="">
+                        </div>
+                        <div class="group" aria-hidden="false">
+                            <img src="src/img/prodpng1.png" alt="">
+                            <img src="src/img/prodpng2.png" alt="">
+                            <img src="src/img/prodpng3.png" alt="">
+                            <img src="src/img/prodpng4.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- location -->
+        <section class="local w-c-c" id="location">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>Location</h2>
+                </div>
+                <div class="contant" dir="ltr">
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1732.7062558218352!2d-9.708577378347593!3d29.707807954610224!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjnCsDQyJzI4LjEiTiA5wrA0MiczNC44Ilc!5e0!3m2!1sar!2sma!4v1796641100804!5m2!1sar!2sma" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                    <div class="mapInfo w-fs-c">
+                        <table>
+                            <tr>
+                                <td class="w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+                                </td>
+                                <td class="w-c-c">
+                                    <h2>Country :</h2>
+                                </td>
+                                <td class="w-c-c">
+                                    <p>Morocco</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg>
+                                </td>
+                                <td class="w-c-c">
+                                    <h2>Region :</h2>
+                                </td>
+                                <td class="w-c-c">
+                                    <p>Souss-Massa</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8h6v13"/><path d="M11 21V4h8v17"/><path d="M14 8h2"/><path d="M14 12h2"/><path d="M14 16h2"/><path d="M8 12h0.01"/><path d="M8 16h0.01"/></svg>
+                                </td>
+                                <td class="w-c-c">
+                                    <h2>City :</h2>
+                                </td>
+                                <td class="w-c-c">
+                                    <p>Tiznit</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L5 21"/><path d="M16 3l3 18"/><path d="M12 4v3"/><path d="M12 11v3"/><path d="M12 18v3"/></svg>
+                                </td>
+                                <td class="w-c-c">
+                                    <h2>Street :</h2>
+                                </td>
+                                <td class="w-c-c">
+                                    <p>chari3 30</p>
+                                </td>
+                            </tr>
+                            <!-- <tr>
+                                <td class="w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/><path d="M9 13h7"/><path d="M9 17h7"/></svg>
+                                </td>
+                                <td class="w-c-c">
+                                    <h2>Place description :</h2>
+                                </td>
+                                <td class="w-c-c">
+                                    Hence the designer must place temporary text on the design so the client can see the complete look, and the role of the Arabic text generator is to save the designer the trouble of searching for placeholder text unrelated to the design's subject, which would look inappropriate.
+                                </td>
+                            </tr> -->
+                        </table>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- about products -->
+        <section class="proInfo w-c-c" id="prodInfo">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>About Our Products</h2>
+                </div>
+                <div class="contant w-c-c" dir="ltr">
+                    <div class="box">
+                        <div class="textInfo w-se-c">
+                             <div class="title">
+                                <div class="infoimg w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v9"/><path d="M8.5 9L12 12.5 15.5 9"/><path d="M4 14v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+                                </div>
+                                <h2>Where We Source Our Products</h2>
+                            </div>
+                            <div class="text">
+                                <p>We import our products from various countries around the world, such as those in Europe, the Middle East, India and China. We also offer locally made products from our own country, Morocco, such as rugs, copperware, daggers, and more...</p>
+                            </div>
+                        </div>
+                        <div class="imgOfInfo">
+                            <img src="src/img/import.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="textInfo w-se-c">
+                             <div class="title">
+                                <div class="infoimg w-c-c">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                                </div>
+                                <h2>Types of Our Products</h2>
+                            </div>
+                            <div class="text">
+                                <p>Our products are diverse, including sewn items such as rugs, sofas and curtains..., wooden furniture such as chairs, beds and tables..., and other categories such as chandeliers, lamps, vases, and more...</p>
+                            </div>
+                        </div>
+                        <div class="imgOfInfo">
+                            <img src="src/img/categories.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- advantages -->
+        <section class="advantages w-c-c" id="advantages">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>Why Choose Us</h2>
+                </div>
+                <div class="contant w-c-fs" dir="ltr">
+                    <div class="box">
+                        <div class="title">
+                            <h2><span></span>Quality</h2>
+                        </div>
+                        <div class="image">
+                            <img src="src/img/quality.jpg" alt="">
+                        </div>
+                        <div class="text">
+                            <p>Our store stands out for offering high-quality products, importing them from trusted sources known for their high quality.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="title">
+                            <h2><span></span>Variety</h2>
+                        </div>
+                        <div class="image">
+                            <img src="src/img/diversity.jpg" alt="">
+                        </div>
+                        <div class="text">
+                            <p>Our store stands out for its wide variety of furniture, because we import these products from many countries around the world, such as China and India.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="title">
+                            <h2><span></span>Trust</h2>
+                        </div>
+                        <div class="image">
+                            <img src="src/img/confidence.jpg" alt="">
+                        </div>
+                        <div class="text">
+                            <p>We are a trustworthy store: we offer only genuine, original, high-quality furniture, because we want our customers to get real furniture, not just furniture that looks good at first glance.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- reviews -->
+        <section class="reviews w-c-c">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>Customer Reviews</h2>
+                </div>
+                <div class="contant" dir="ltr">
+                    <div class="box">
+                        <div class="name">
+                            <h2><span></span>Omar</h2>
+                        </div>
+                        <div class="comment">
+                            <p>A wonderful store in every sense of the word! I went in looking for just one piece and left planning to redo my entire home décor. I found luxurious Italian furniture alongside simple Scandinavian designs and Turkish pieces with beautiful ornaments, all in one place. The selection is very wide and the quality is excellent, and I recommend it to anyone looking for something different from what is found in the usual markets.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="name">
+                            <h2><span></span>Said</h2>
+                        </div>
+                        <div class="comment">
+                            <p>The staff's manner is very refined and shows real experience. They helped me choose a living room set that suits the size of my home and the colors of my walls, and they explained the difference between European and Asian wood in terms of durability and care, with great patience and without any pressure to complete the purchase. I felt they cared more about my comfort than about making a sale.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="name">
+                            <h2><span></span>Ahmed</h2>
+                        </div>
+                        <div class="comment">
+                            <p>A great variety of designs, from luxurious classic to simple modern, with something to suit every taste and budget. The prices are reasonable compared to the quality of the pieces and their country of origin. The only point I hope will be improved is delivery speed: I waited more than two weeks for my order to arrive, but the wait was worth it in the end.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="name">
+                            <h2><span></span>Abdullah</h2>
+                        </div>
+                        <div class="comment">
+                            <p>I bought a complete bedroom set imported from Spain, and the craftsmanship is truly impressive, from the carvings on the bed to the finish of the wardrobe and drawers. Everyone who visits me asks where I bought it. I thank the store for its honesty in describing the pieces, as what I received was exactly what I saw in the showroom.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="name">
+                            <h2><span></span>Sanaa</h2>
+                        </div>
+                        <div class="comment">
+                            <p>The store is very well organized and divided by country of origin, which made it easy for me to compare the different design schools, and I felt as if I were touring an international furniture exhibition. Some pieces are relatively expensive, but there are good seasonal offers, and I benefited from a decent discount on a dining table.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="name">
+                            <h2><span></span>Marwa</h2>
+                        </div>
+                        <div class="comment">
+                            <p>The best furniture shopping experience I have had so far. The after-sales service is respectful and quick to respond, and the installation team arrived at the agreed time and assembled the pieces in my home very precisely, without any scratches or mess. They even cleaned the place before leaving. I will definitely come back to buy the rest of the pieces for my home.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- contact -->
+        <section class="contact w-c-c">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>Contact Us</h2>
+                </div>
+                <div class="contant w-c-c" dir="ltr">
+                    <div class="hi">
+                        <h2>Contact us and tell us what you are looking for</h2>
+                    </div>
+                    <form action="" class="w-c-c" method="post" id="contactForm">
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                            <input type="text" name="" id="" required placeholder="Name">
+                        </div>
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                            <input type="email" name="" id="" required placeholder="Email">
+                        </div>
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>
+                            <textarea name="" id="" required placeholder="Tell us what you would like to say"></textarea>
+                        </div>
+                        <div class="w-c-c">
+                            <button>Send Message</button>
+                        </div>
+                    </form>
+                    <div class="links w-c-c">
+                        <a href="https://web.facebook.com/profile.php?id=61596258900189">
+                            <div class="w-c-c">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            </div>
+                        </a>
+                        <a href="https://www.instagram.com/said2code/">
+                            <div class="w-c-c">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+                            </div>
+                        </a>
+                        <a href="https://www.tiktok.com/@said2code?_r=1&_d=f6l4jj8jm9de22&sec_uid=MS4wLjABAAAALavBbBQRB7jwfTixkeGiMNZjHH9Sa_BaaHvioBCLBvxSIzu8fVqtgkPfT7yhWeks&share_author_id=7712245369123570694&sharer_language=ar&source=h5_m&u_code=f6l4kieekd05lh&timestamp=1795722549&user_id=7712245369123570694&sec_user_id=MS4wLjABAAAALavBbBQRB7jwfTixkeGiMNZjHH9Sa_BaaHvioBCLBvxSIzu8fVqtgkPfT7yhWeks&item_author_type=1&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7712245398823290676&share_link_id=e79aeb7a-c0b4-438a-a1d2-c2de7d637e63&share_app_id=1233&ugbiz_name=ACCOUNT&ug_btm=b8727%2Cb7360&social_share_type=5&enable_checksum=1">
+                            <div class="w-c-c">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/212717984647">
+                            <div class="w-c-c">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- qaf -->
+        <section class="qaf w-c-c">
+            <article class="w-c-c">
+                <div class="title" dir="ltr">
+                    <h2><span></span>Frequently Asked Questions</h2>
+                </div>
+                <div class="contant w-c-c" dir="ltr">
+                    <div class="box" id="faq1">
+                        <div class="question" onclick="faqs(1)">
+                            <h2>Which countries does the store import furniture from?</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M18.71,8.21a1,1,0,0,0-1.42,0l-4.58,4.58a1,1,0,0,1-1.42,0L6.71,8.21a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.59,4.59a3,3,0,0,0,4.24,0l4.59-4.59A1,1,0,0,0,18.71,8.21Z"/></svg>
+                        </div>
+                        <div class="answer">
+                            <p>We import furniture from several countries around the world, including Italy, Spain, Turkey and the Northern European (Scandinavian) countries, in addition to distinctive Asian pieces. The showroom is divided by country of origin to make browsing and comparison easier.</p>
+                        </div>
+                    </div>
+                    <div class="box" id="faq2">
+                        <div class="question" onclick="faqs(2)">
+                            <h2>Does the store offer delivery and installation?</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M18.71,8.21a1,1,0,0,0-1.42,0l-4.58,4.58a1,1,0,0,1-1.42,0L6.71,8.21a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.59,4.59a3,3,0,0,0,4.24,0l4.59-4.59A1,1,0,0,0,18.71,8.21Z"/></svg>
+                        </div>
+                        <div class="answer">
+                            <p>Yes, we provide delivery and installation both inside and outside the city. The installation team arrives at the agreed time and assembles the pieces with care, then cleans the area before leaving. Delivery time varies depending on the type of piece, especially imported pieces that are ordered specially.</p>
+                        </div>
+                    </div>
+                    <div class="box" id="faq3">
+                        <div class="question" onclick="faqs(3)">
+                            <h2>Are there offers or installment plans available?</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M18.71,8.21a1,1,0,0,0-1.42,0l-4.58,4.58a1,1,0,0,1-1.42,0L6.71,8.21a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.59,4.59a3,3,0,0,0,4.24,0l4.59-4.59A1,1,0,0,0,18.71,8.21Z"/></svg>
+                        </div>
+                        <div class="answer">
+                            <p>Yes, we offer seasonal deals and discounts on selected collections throughout the year. Flexible payment options are also available for some purchases, and you can ask our sales team about them.</p>
+                        </div>
+                    </div>
+                    <div class="box" id="faq4">
+                        <div class="question" onclick="faqs(4)">
+                            <h2>Can I return or exchange a piece?</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M18.71,8.21a1,1,0,0,0-1.42,0l-4.58,4.58a1,1,0,0,1-1.42,0L6.71,8.21a1,1,0,0,0-1.42,0,1,1,0,0,0,0,1.41l4.59,4.59a3,3,0,0,0,4.24,0l4.59-4.59A1,1,0,0,0,18.71,8.21Z"/></svg>
+                        </div>
+                        <div class="answer">
+                            <p>A piece can be exchanged or returned within a set period from the date of receipt, provided it is in its original condition. Custom-made pieces are subject to special terms, and we recommend reviewing the return policy before purchasing. We also provide after-sales service to help with any concerns.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+
+        <!-- footer -->
+        <footer class="w-c-c">
+            <article class="w-c-c" dir="ltr">
+                <div class="logo w-c-c">
+                    <img src="src/img/logo.png" alt="logo">
+                    <h2>Africha</h2>
+                </div>
+                <div class="lists w-sa-c">
+                    <div class="list">
+                        <h2><span></span>Our Platforms</h2>
+                        <ul>
+                            <li><a href="https://web.facebook.com/profile.php?id=61596258900189">Facebook</a></li>
+                            <li><a href="https://www.instagram.com/said2code/">Instagram</a></li>
+                            <li><a href="https://www.tiktok.com/@said2code?_r=1&_d=f6l4jj8jm9de22&sec_uid=MS4wLjABAAAALavBbBQRB7jwfTixkeGiMNZjHH9Sa_BaaHvioBCLBvxSIzu8fVqtgkPfT7yhWeks&share_author_id=7712245369123570694&sharer_language=ar&source=h5_m&u_code=f6l4kieekd05lh&timestamp=1795722549&user_id=7712245369123570694&sec_user_id=MS4wLjABAAAALavBbBQRB7jwfTixkeGiMNZjHH9Sa_BaaHvioBCLBvxSIzu8fVqtgkPfT7yhWeks&item_author_type=1&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7712245398823290676&share_link_id=e79aeb7a-c0b4-438a-a1d2-c2de7d637e63&share_app_id=1233&ugbiz_name=ACCOUNT&ug_btm=b8727%2Cb7360&social_share_type=5&enable_checksum=1">TikTok</a></li>
+                        </ul>
+                    </div>
+                    <div class="list">
+                        <h2><span></span>Contact Information</h2>
+                        <ul>
+                            <li>said2code@gmail.com</li>
+                            <li>+212 717984647</li>
+                            <li><a href="https://wa.me/212717984647">WhatsApp</a></li>
+                        </ul>
+                    </div>
+                    <div class="list">
+                        <h2><span></span>Import Regions</h2>
+                        <ul>
+                            <li>Europe</li>
+                            <li>Asia</li>
+                            <li>North Africa</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copyRight">
+                    <h3>Copyright : 2026</h3>
+                </div>
+            </article>
+        </footer>
+        
+
+        <!-- script -->
+         <script>
+            localStorage.setItem("lang" , "en");
+         </script>
+        <script src="src/js/main.js"></script>
+        <script src="src/js/email.js"></script>
+
+
+    </body>
+</html>
