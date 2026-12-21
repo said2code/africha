@@ -4,7 +4,7 @@ document.getElementById('contactForm').addEventListener('submit' , (form)=>{
     form.preventDefault();
 
     var formData = new FormData(document.getElementById('contactForm'));
-    fetch("http://localhost/africha/app.php" , {
+    fetch("https://said2code.github.io/africha/app.php" , {
         method : "POST" , body : formData
     });
 
